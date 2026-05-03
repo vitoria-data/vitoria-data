@@ -1,8 +1,9 @@
-# Olá! Eu sou a Vitória Amaral
+# 👋 Hello! Welcome to my GitHub profile.
 
-- Graduanda em **Ciências Econômicas**
-- Entusiasta de Tecnologia aplicada ao mercado financeiro e análise de dados
-- Objetivo: Unir teoria econômica com ferramentas de análise
+- Meu nome é Vitória, e sou graduanda em **Ciências Econômicas**
+- Sou entusiasta de Tecnologia aplicada ao mercado financeiro e análise de dados
+- Meu objetivo é unir a teoria econômica com ferramentas de análise
+
 - 💬 Pergunte-me sobre: Economia ou meus projetos iniciais
 
 ## Ferramentas e Aprendizado:
@@ -18,14 +19,9 @@
   <img src="https://img.shields.io/badge/VBA-C71585?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 </p>
 
-## 🌐 Conecte-se:
+## 🌐 Conecte-se comigo!
 <p align="left">
   <a href="https://linkedin.com/in/vitoria-data-fnc" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-DDA0DD?style=for-the-badge&logo=linkedin&logoColor=black" />
   </a>
-</p>
-
-## Estatísticas:
-<p align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitoria-data&layout=compact&langs_count=7&theme=merko&title_color=ff69b4&text_color=ffffff&icon_color=ff69b4&bg_color=1c1917" />
 </p>
